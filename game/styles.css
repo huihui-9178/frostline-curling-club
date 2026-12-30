@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#274b73,#0b1626 70%);color:#eef7ff;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+#arena{max-width:1320px;margin:auto;padding:14px}header{display:flex;justify-content:space-between;align-items:center;gap:20px}
+h1{margin:0;font-size:34px;letter-spacing:.02em;text-shadow:0 3px 18px #0008}header p{margin:4px 0 10px;color:#bcd7f2}
+#scoreboard{background:linear-gradient(145deg,#102b47,#071423);border:1px solid #6fb6e866;border-radius:14px;padding:10px 16px;font-weight:700;text-align:right;box-shadow:0 10px 30px #0006}
+canvas{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff22;background:#dceef8}
+#controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px 2px}button{background:linear-gradient(#ffd75e,#f2a93b);border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px #0006}
+button:active{transform:translateY(1px)}label{background:#ffffff14;padding:9px 12px;border-radius:999px}input{accent-color:#ffcf4d}#hint{color:#bcd7f2;font-size:14px}

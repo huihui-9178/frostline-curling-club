@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frostline Curling Club</title><link rel="stylesheet" href="styles.css"></head>
+<body><main id="arena">
+<header><div><h1>❄ Frostline Curling Club</h1><p>Draw to the button, freeze to the guard, or take out the shot stone.</p></div>
+<div id="scoreboard" aria-live="polite"></div></header>
+<canvas id="sheetCanvas" width="1280" height="620"></canvas>
+<section id="controls">
+<button id="throwButton">🥌 Throw stone</button>
+<label>Power <input id="powerRange" type="range" min="35" max="100" value="68"></label>
+<label>Curl <input id="curlRange" type="range" min="-100" max="100" value="35"></label>
+<button id="sweepButton">🧹 Sweep! (hold)</button>
+<button id="newMatchButton">↺ New match</button>
+<span id="hint">Move mouse to aim · ←/→ fine aim · A/D curl · Space throw · hold S or Sweep while sliding</span>
+</section></main>
+<script src="js/curlingPhysics.js"></script>
+<script src="js/curlingAiOpponent.js"></script>
+<script src="js/curlingAudio.js"></script>
+<script src="js/curlingRenderer.js"></script>
+<script src="js/curlingGameController.js"></script>
+</body></html>
